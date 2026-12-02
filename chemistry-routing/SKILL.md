@@ -1,0 +1,37 @@
+---
+name: chemistry-routing
+description: >-
+  Use first when a chemistry question arrives and the format is unclear — routes
+  to full analytical-chemistry pack, mechanism, stoichiometry, lab safety, or
+  a shared notes board (if your team has one).
+metadata:
+  pattern: pipeline
+  version: "1.0.2"
+---
+# Chemistry skill routing
+
+Use when a chemistry ask arrives and the format is unclear. Prefer one primary skill; A notes board is working memory, not a substitute for reasoning.
+
+## Route
+
+| Ask | Skill |
+|-----|--------|
+| Analytical chemistry (any chapter / unclear which) | [analytical-chemistry-routing](../analytical-chemistry-routing/SKILL.md) |
+| Mechanism, arrow-pushing, intermediates, stereochem path | [chemistry-mechanism](../chemistry-mechanism/SKILL.md) |
+| Balance, limiting reagent, yield, concentration, dilution | [chemistry-stoichiometry](../chemistry-stoichiometry/SKILL.md) |
+| Lab hazards, PPE, incompatibilities, waste framing | [chemistry-lab-safety](../chemistry-lab-safety/SKILL.md) |
+| Hold compounds/reactions/claims across turns or hand them to another bot | a shared notes board (if your team has one) |
+| Falsifiable experiment / evidence vs theory | scientific-method-first-principles (cursor-user-skills pack; `~/.cursor/skills` or `~/.claude/skills`) |
+| Heavy KaTeX / GitHub math render | [github-katex-math-hygiene](../github-katex-math-hygiene/SKILL.md) |
+| Analytical-mechanics framing of a chem/process system | [analytical-mechanics-propose](../analytical-mechanics-propose/SKILL.md) |
+
+## Defaults
+
+- Language: follow the user (zh-TW preferred when they write Chinese).
+- Never invent CAS numbers, spectra, measured yields, or toxicity numbers — mark unknowns.
+- Dual-use / weaponization / illicit synthesis: refuse; stay at high-level textbook education only when clearly academic.
+- Working notes across turns or bots: a shared notes board; MemNet only for graphs/models.
+
+## Related box skills (not duplicated here)
+
+`mcp-memnet`, `memnet-format`, `memnet-multitask`, `mcp-latex`, `academic-report-generator`, `risk-assessor`.
