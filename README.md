@@ -1,6 +1,6 @@
 # skills-science
 
-Science and teaching skills: physics, chemistry, analytical chemistry (Skoog-aligned), epistemology, lesson-plan cuts, constrained surrogates, applied math.
+Science and teaching skills: physics, chemistry, analytical chemistry (Skoog-aligned), epistemology, lesson-plan cuts, constrained surrogates, applied math. Also the full scientific method for engineering and academic report writing.
 
 Agent Skills for Cursor and Claude Code. Each folder holds one skill (`<name>/SKILL.md`).
 
@@ -8,8 +8,9 @@ Agent Skills for Cursor and Claude Code. Each folder holds one skill (`<name>/SK
 
 Symlink a skill folder into `~/.cursor/skills/` and/or `~/.claude/skills/`, or use a project-level `.cursor/skills/` or `.claude/skills/` folder. Do not clone this repo over an existing skills folder.
 
-## Skills (51)
+## Skills (53)
 
+- `academic-report-generator`
 - `analytical-chemistry-calibration`
 - `analytical-chemistry-data-quality`
 - `analytical-chemistry-electrochemistry`
@@ -61,6 +62,7 @@ Symlink a skill folder into `~/.cursor/skills/` and/or `~/.claude/skills/`, or u
 - `physics-problem-solve`
 - `physics-relu-milp-embed`
 - `physics-routing`
+- `scientific-method-first-principles`
 
 ## Licence
 
