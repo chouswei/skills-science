@@ -6,7 +6,7 @@ description: >-
   a shared notes board (if your team has one).
 metadata:
   pattern: pipeline
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 # Chemistry skill routing
 
@@ -21,7 +21,7 @@ Use when a chemistry ask arrives and the format is unclear. Prefer one primary s
 | Balance, limiting reagent, yield, concentration, dilution | [chemistry-stoichiometry](../chemistry-stoichiometry/SKILL.md) |
 | Lab hazards, PPE, incompatibilities, waste framing | [chemistry-lab-safety](../chemistry-lab-safety/SKILL.md) |
 | Hold compounds/reactions/claims across turns or hand them to another bot | a shared notes board (if your team has one) |
-| Falsifiable experiment / evidence vs theory | scientific-method-first-principles (cursor-user-skills pack; `~/.cursor/skills` or `~/.claude/skills`) |
+| Falsifiable experiment / evidence vs theory | scientific-method-first-principles (skills-science) |
 | Heavy KaTeX / GitHub math render | [github-katex-math-hygiene](../github-katex-math-hygiene/SKILL.md) |
 | Analytical-mechanics framing of a chem/process system | [analytical-mechanics-propose](../analytical-mechanics-propose/SKILL.md) |
 
@@ -35,3 +35,6 @@ Use when a chemistry ask arrives and the format is unclear. Prefer one primary s
 ## Related box skills (not duplicated here)
 
 `mcp-memnet`, `memnet-format`, `memnet-multitask`, `mcp-latex`, `academic-report-generator`, `risk-assessor`.
+
+## History
+- 1.0.3 (2026-12-10): the pack pointer names the split repo instead of the retired pack.
