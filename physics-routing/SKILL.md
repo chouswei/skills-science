@@ -6,7 +6,7 @@ description: >-
   surrogates, analytical mechanics, or math hygiene.
 metadata:
   pattern: pipeline
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 # Physics skill routing
 
@@ -23,8 +23,8 @@ Use when a physics ask arrives and the format is unclear. Prefer one primary ski
 | Physics-consistent learned surrogate / constrained NN / MILP or KAN embed | [physics-constrained-surrogate-routing](../physics-constrained-surrogate-routing/SKILL.md) |
 | Analytical-mechanics / Lagrangian / Hamiltonian / control framing of a system | [analytical-mechanics-propose](../analytical-mechanics-propose/SKILL.md) |
 | Heavy KaTeX / GitHub math render failures | [github-katex-math-hygiene](../github-katex-math-hygiene/SKILL.md) |
-| Experiment design / falsifiable claims vs theory | scientific-method-first-principles (cursor-user-skills pack; `~/.cursor/skills` or `~/.claude/skills`) |
-| Feedback loops, stability, dynamic systems control | control-theory-planner (cursor-user-skills pack; `~/.cursor/skills` or `~/.claude/skills`) |
+| Experiment design / falsifiable claims vs theory | scientific-method-first-principles (skills-science) |
+| Feedback loops, stability, dynamic systems control | control-theory-planner (skills-eng) |
 
 ## Domain cues (still pick a skill above)
 
@@ -47,3 +47,6 @@ Use when a physics ask arrives and the format is unclear. Prefer one primary ski
 ## Related (not duplicated here)
 
 `analytical-mechanics-propose`, `github-katex-math-hygiene`, `mcp-latex`, `academic-report-generator`, `risk-assessor`, `mcp-memnet`, `memnet-format`, `memnet-multitask`.
+
+## History
+- 1.0.3 (2026-12-10): the pack pointers name the split repos instead of the retired pack.
