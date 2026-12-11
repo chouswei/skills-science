@@ -3,12 +3,14 @@ name: physics-routing
 description: >-
   Use first when a physics question arrives and the format is unclear — routes
   to problem-solve, concept explain, lab framing, a shared notes board, constrained
-  surrogates, analytical mechanics, or math hygiene.
+  surrogates, analytical mechanics, or math hygiene. Graph and model memory goes to SysMLEdge; the MemNet skills it names are for tool developers only.
 metadata:
   pattern: pipeline
-  version: "1.0.3"
+  version: "1.0.4"
 ---
 # Physics skill routing
+
+**The MemNet skills named under Related are for tool developers only (a bot that develops the tool and cannot use Atelier or SysMLEdge); every other bot keeps notes on Atelier and graphs or models on SysMLEdge.**
 
 Use when a physics ask arrives and the format is unclear. Prefer one primary skill; do not invent data, citations, or measured values. A notes board is working memory, not a substitute for reasoning.
 
@@ -41,12 +43,13 @@ Use when a physics ask arrives and the format is unclear. Prefer one primary ski
 - Show symbols and units; never invent experimental numbers, constants beyond standard CODATA-class values you actually know, or citations.
 - Dual-use (weaponization, clandestine nuclear/EMP detail): refuse; stay at high-level textbook education only when clearly academic.
 - Prefer KaTeX `\(...\)` / `$$...$$` for equations in chat.
-- Working notes across turns or bots: a shared notes board; MemNet only for graphs/models.
+- Working notes across turns or bots: a shared notes board; graphs and models: SysMLEdge (the MemNet route is for tool developers only).
 - Surrogate / MILP skills never mint product assay SHALLs (locked assay / product coefficients).
 
 ## Related (not duplicated here)
 
-`analytical-mechanics-propose`, `github-katex-math-hygiene`, `mcp-latex`, `academic-report-generator`, `risk-assessor`, `mcp-memnet`, `memnet-format`, `memnet-multitask`.
+`analytical-mechanics-propose`, `github-katex-math-hygiene`, `mcp-latex`, `academic-report-generator`, `risk-assessor`, `mcp-memnet`, `memnet-format`, `memnet-multitask` (tool developers only).
 
 ## History
+- 1.0.4 (2026-12-11): MemNet mentions marked tool developers only; other bots pointed to Atelier and SysMLEdge.
 - 1.0.3 (2026-12-10): the pack pointers name the split repos instead of the retired pack.
