@@ -1,11 +1,11 @@
 ---
 name: lpg-scientific-method
 description: >-
-  Use in Lesson-Plan-Generator when a physics lesson needs a falsifiable check. Classroom cut of scientific-method-first-principles. No engineering pipeline, no invented data.
+  Use in Lesson-Plan-Generator when a physics lesson needs a falsifiable check. Classroom cut of a retired scientific-method skill; use invention-along-principles for the full method. No engineering pipeline, no invented data.
 ---
 # Classroom scientific method
 
-Cut down from the user pack skill scientific-method-first-principles. Drop the JSON pipeline, principle retriever, SLOs, and telemetry. This is one senior-high physics lesson.
+Cut down from an earlier scientific-method skill, now retired; the full method is invention-along-principles. Drop the JSON pipeline, principle retriever, SLOs, and telemetry. This is one senior-high physics lesson.
 
 ## Steps
 

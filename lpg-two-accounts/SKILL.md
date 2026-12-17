@@ -1,11 +1,11 @@
 ---
 name: lpg-two-accounts
 description: >-
-  Use in Lesson-Plan-Generator when one demo seems to support two physics stories. Classroom cut of empirical-paradox-synthesis. No metrics, SLOs, or telemetry.
+  Use in Lesson-Plan-Generator when one demo seems to support two physics stories. Classroom cut of a retired both/and synthesis skill. No metrics, SLOs, or telemetry.
 ---
 # Two accounts of one demo
 
-Cut down from empirical-paradox-synthesis. Two stories both look valid. Do not average them.
+Cut down from an earlier both/and synthesis skill, now retired. Two stories both look valid. Do not average them.
 
 ## Steps
 
